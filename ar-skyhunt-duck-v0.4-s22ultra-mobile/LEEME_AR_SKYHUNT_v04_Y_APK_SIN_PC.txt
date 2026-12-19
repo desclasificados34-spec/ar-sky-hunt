@@ -1,0 +1,33 @@
+====================================================================
+AR SKY HUNT v0.4 - 3D REAL, AUDIO 3D, MISIONES Y COMPILADOR APK NUBE
+====================================================================
+
+NOVEDADES DE v0.4
+1. PATOS Y JEFE FINAL EN 3D VOLUMETRICO REAL (ducks3d.js):
+   - Cuerpo, cabeza, pico, alas batientes 3D y corona del Jefe girando en perspectiva
+     con sombra dinamica proyectada sobre tu cama, mesa o piso real.
+2. AUDIO DIRECCIONAL ESTEREO 3D (audio3d.js):
+   - Con audifonos escuchas los graznidos y aleteos en el oido izquierdo o derecho
+     segun donde vuele el pato fuera de tu vista.
+   - Buses Master y SFX independientes + boton Silenciar.
+3. MISIONES DIARIAS, CALENDARIO FLEXIBLE, LOGROS Y SUPERVIVENCIA (retention.js):
+   - 3 misiones diarias cortas (5 min), calendario de 7 dias acumulados sin castigos,
+     6 logros con monedas y Modo Supervivencia Infinito con 3 vidas.
+4. NUEVA ARMA Y SKINS 3D EN TALLER:
+   - Rifle Pulso AR-X desbloqueable (5 tiros, haz neon) + 4 skins cosmeticas 3D
+     (Madera Clasica, Carbono Tactico, Oro Real, Neon Cyber).
+5. KIT PARA COMPILAR TU PROPIO .APK EN LA NUBE SIN PC:
+   - Incluye package.json, capacitor.config.json y .github/workflows/build-android-apk.yml.
+
+COMO PROBAR HOY EN 60 SEGUNDOS (WEB/PWA EN S22 ULTRA)
+- Sube este ZIP a https://tiiny.host (o extrae y sube a https://app.netlify.com/drop)
+  y abre el enlace https:// en Chrome en tu Galaxy S22 Ultra.
+
+COMO GENERAR UN ARCHIVO .APK REAL SOLO CON TU CELULAR (SIN PC, GRATIS)
+1. Crea una cuenta gratuita en github.com desde Chrome en tu S22 Ultra y crea un
+   repositorio nuevo (puede ser privado o publico).
+2. Descomprime este ZIP y sube los archivos al repositorio (incluyendo la carpeta .github).
+3. Entra a la pestana "Actions" de tu repositorio en GitHub -> "Compilar APK Android (Sin PC)"
+   -> toca "Run workflow".
+4. En ~3 minutos GitHub compila automaticamente tu app y te deja el boton de descarga
+   "AR-Sky-Hunt-v0.4-APK" (contiene app-debug.apk listo para instalar en tu S22 Ultra).
