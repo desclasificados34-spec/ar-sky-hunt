@@ -1,0 +1,11 @@
+{
+  "appId": "com.arskyhunt.mobile",
+  "appName": "AR Sky Hunt",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

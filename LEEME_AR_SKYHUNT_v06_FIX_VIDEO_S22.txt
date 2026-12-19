@@ -1,0 +1,19 @@
+====================================================================
+AR SKY HUNT v0.6 - CORRECCIONES BASADAS EN TU VIDEO REAL DEL S22 ULTRA
+====================================================================
+
+MEJORAS DIRECTAS DETECTADAS AL AUDITAR TU VIDEO:
+1. GIROSCOPIO VERTICAL (ARRIBA/ABAJO) REESCRITO POR GRAVEDAD REAL:
+   - En v0.4 el eje vertical usaba la rotacion lateral (roll), haciendo perder el foco
+     y mostrando "APUNTA MAS ABAJO" aunque movieras el telefono.
+   - Ahora v0.6 calcula la inclinacion vertical real usando la gravedad en eje Z
+     (0 deriva, 0 saltos) y detecta automaticamente horizontal izquierdo o derecho.
+2. HUD SUPERIOR LIMPIO EN 1 SOLA FILA:
+   - El boton AJUSTES ya no cae en segunda fila ni tapa el radar ni los avisos.
+   - Ahora arriba a la derecha solo tienes [PATIO] [MISIONES] [MENU].
+3. FILTRO ANTI-CAJA GIGANTE DE VENTANA:
+   - Se corrigio el escaner de brillo para que no dibuje un rectangulo amarillo gigante
+     cubriendo toda la pared cuando hay reflejos de luz.
+4. TODO LO DE v0.5 INCLUIDO:
+   - Profundidad real 3D en metros (5m a 34m), perfiles PIEZA / PATIO / ABIERTO,
+     Telemetro en vivo, Radar Brujula 360, flechas en borde de pantalla y Zoom 1x/2x.
